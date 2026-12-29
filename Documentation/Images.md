@@ -19,7 +19,8 @@ hex format. A 4K PDP-8 image contains 4096 words; `basic8k.hex` contains
    - Press **C** (Continue).
 
 The current `Simulation/Panel.dig` preloads
-`../Images/maindec-08-d1gd-1.hex` by default.
+`../Images/os8_bootstrap.hex` and loads `RX01_DISK` from
+`../Images/os8_rx.rx01` through the `romContent` setting.
 `Simulation/PDP-8.dig` preloads `../Images/basic8k.hex` when opened directly.
 
 Interactive programs expect lines terminated with Enter/CR. With the current
@@ -154,6 +155,28 @@ WR WN WB WQ WK WB WN WR
 ```
 
 The program then returns to `W. YOUR MOVE?` for the next command/move.
+
+---
+
+## OS/8 RX01 Disk Image
+
+`Images/os8_rx.rx01` is a raw 256,256-byte OS/8 RX01 disk image
+(77 tracks × 26 sectors × 128 bytes, OS/8 VERSION 3Q). It is used with the
+RX8E disk controller in `Simulation/RX8E.dig` and the RX01 bootstrap loader;
+see [RX8E](RX8E.md) for the controller, bootstrap, and verification details.
+
+The bootstrap loader is supplied as `Images/os8_bootstrap.hex` for the Panel
+program-memory preload. In the Panel, pulse `CLR_TTY` (which asserts `~CLRIN`)
+after pressing `S`, then press `CLR`, load `PC=0033`, and continue at `C`.
+
+The unmodified image boots to the OS/8 prompt on the MC8i/RX8E LD12 simulation
+and `DIR` reports the expected layout:
+
+```text
+BUILD .SV  33           HELP  .SV   8           BASIC .UF   4
+...
+  36 FILES IN  437 BLOCKS -    1 FREE BLOCKS
+```
 
 ---
 

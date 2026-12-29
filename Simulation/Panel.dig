@@ -5,7 +5,15 @@
     <entry>
       <string>romContent</string>
       <romList>
-        <roms/>
+        <roms>
+          <entry>
+            <string>RX01_DISK</string>
+            <romFile>
+              <romFile>../Images/os8_rx.rx01</romFile>
+              <bigEndian>false</bigEndian>
+            </romFile>
+          </entry>
+        </roms>
       </romList>
     </entry>
     <entry>
@@ -14,7 +22,7 @@
     </entry>
     <entry>
       <string>preloadProgramFile</string>
-      <file>../Images/maindec-08-d1gd-1.hex</file>
+      <file>../Images/os8_bootstrap.hex</file>
     </entry>
   </attributes>
   <visualElements>
