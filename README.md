@@ -7,3 +7,6 @@ The original version always uses all 8 Control Pulsed during EXEC, this version 
 
 ## Panel
 ![Panel](Documentation/Panel.svg)
+
+## Images
+See [Supplied Images](Documentation/Images.md) for MAINDEC diagnostics, Focal, BASIC-8K, and CHEKMO-II startup instructions and switch settings.

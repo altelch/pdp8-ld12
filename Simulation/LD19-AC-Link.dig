@@ -526,6 +526,17 @@
       <elementAttributes/>
       <pos x="1300" y="780"/>
     </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>PDP-8/i RAL/RAR combined -&gt; 3776
+PDP-8/LD12  -&gt; 7777</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1300" y="700"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>

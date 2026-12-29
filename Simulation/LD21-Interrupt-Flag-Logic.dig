@@ -387,10 +387,10 @@
         </entry>
         <entry>
           <string>Description</string>
-          <string>Force high if not used.</string>
+          <string>Force high if no MC8/i installed.</string>
         </entry>
       </elementAttributes>
-      <pos x="1100" y="680"/>
+      <pos x="1060" y="680"/>
     </visualElement>
   </visualElements>
   <wires>

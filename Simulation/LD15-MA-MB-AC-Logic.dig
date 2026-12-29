@@ -844,12 +844,10 @@
         </entry>
         <entry>
           <string>Description</string>
-          <string>Support multiple devices using 
-RDE to load Data into AC by
-supporting Tri-State.</string>
+          <string>RDE is required by TTY and MC8i.</string>
         </entry>
       </elementAttributes>
-      <pos x="1940" y="0"/>
+      <pos x="1940" y="20"/>
     </visualElement>
   </visualElements>
   <wires>

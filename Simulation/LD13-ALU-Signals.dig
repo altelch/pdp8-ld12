@@ -21,6 +21,10 @@
           <string>Label</string>
           <string>CP0_L</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="120"/>
     </visualElement>
@@ -30,6 +34,10 @@
         <entry>
           <string>Label</string>
           <string>CP2_L</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="340"/>
@@ -61,6 +69,10 @@
           <string>Label</string>
           <string>AND</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="200"/>
     </visualElement>
@@ -71,6 +83,10 @@
           <string>Label</string>
           <string>TAD</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="80"/>
     </visualElement>
@@ -80,6 +96,10 @@
         <entry>
           <string>Label</string>
           <string>IOT</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="480"/>
@@ -101,6 +121,10 @@
           <string>Label</string>
           <string>ISZ</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="520"/>
     </visualElement>
@@ -110,6 +134,10 @@
         <entry>
           <string>Label</string>
           <string>JMS</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="660"/>
@@ -131,6 +159,10 @@
           <string>Label</string>
           <string>OPG1_L</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="400"/>
     </visualElement>
@@ -150,6 +182,10 @@
         <entry>
           <string>Label</string>
           <string>OPG2_L</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="440"/>
@@ -292,11 +328,6 @@
         </entry>
       </elementAttributes>
       <pos x="1280" y="200"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Not</elementName>
-      <elementAttributes/>
-      <pos x="1540" y="140"/>
     </visualElement>
     <visualElement>
       <elementName>Not</elementName>
@@ -455,6 +486,10 @@
           <string>Label</string>
           <string>F2</string>
         </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
       </elementAttributes>
       <pos x="560" y="1000"/>
     </visualElement>
@@ -464,6 +499,10 @@
         <entry>
           <string>Label</string>
           <string>F7</string>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="1040"/>
@@ -477,6 +516,11 @@
         </entry>
       </elementAttributes>
       <pos x="560" y="720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Not</elementName>
+      <elementAttributes/>
+      <pos x="1540" y="140"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -533,12 +577,12 @@
       <p2 x="1460" y="140"/>
     </wire>
     <wire>
-      <p1 x="1580" y="140"/>
-      <p2 x="1620" y="140"/>
-    </wire>
-    <wire>
       <p1 x="1640" y="140"/>
       <p2 x="1660" y="140"/>
+    </wire>
+    <wire>
+      <p1 x="1580" y="140"/>
+      <p2 x="1620" y="140"/>
     </wire>
     <wire>
       <p1 x="1460" y="140"/>
@@ -825,16 +869,16 @@
       <p2 x="1100" y="460"/>
     </wire>
     <wire>
-      <p1 x="1260" y="100"/>
-      <p2 x="1260" y="120"/>
-    </wire>
-    <wire>
       <p1 x="1260" y="160"/>
       <p2 x="1260" y="180"/>
     </wire>
     <wire>
       <p1 x="1260" y="240"/>
       <p2 x="1260" y="300"/>
+    </wire>
+    <wire>
+      <p1 x="1260" y="100"/>
+      <p2 x="1260" y="120"/>
     </wire>
     <wire>
       <p1 x="1260" y="180"/>
@@ -853,12 +897,12 @@
       <p2 x="1200" y="440"/>
     </wire>
     <wire>
-      <p1 x="1460" y="140"/>
-      <p2 x="1460" y="360"/>
-    </wire>
-    <wire>
       <p1 x="1460" y="520"/>
       <p2 x="1460" y="920"/>
+    </wire>
+    <wire>
+      <p1 x="1460" y="140"/>
+      <p2 x="1460" y="360"/>
     </wire>
     <wire>
       <p1 x="1400" y="820"/>
